@@ -1,0 +1,42 @@
+1. Lesplanning in tijdsblokken
+Ik vul in hoe lang mijn les duurt en welke onderdelen ik wil doen. De tool verdeelt de tijd automatisch in blokken. Zo zie ik snel of mijn les realistisch is gepland.
+
+2. Lesopener generator
+Ik klik op een knop en krijg een vraag of stelling om een les mee te beginnen. Bijvoorbeeld een discussie, een korte denkvraag of een creatieve opdracht om de klas wakker te maken.
+
+3. Exit-ticket generator
+Aan het einde van een les laat ik drie korte vragen zien, zoals: wat heb je geleerd, wat was lastig en wat wil je nog weten? Studenten vullen het in en ik krijg snel inzicht in hoe de les ging.
+
+4. Reflectietool voor studenten
+Studenten beantwoorden een paar vaste vragen over hun werk: wat ging goed, wat zou je anders doen en wat heb je geleerd? De antwoorden kunnen ze opslaan of downloaden.
+
+5. Projectchecklist voor studenten
+Een lijst met dingen die een student moet controleren voordat hij iets inlevert. Bijvoorbeeld: heb ik mijn bronvermelding, mijn afbeeldingen en mijn pdf gecontroleerd?
+
+6. Boodschappenlijst
+Ik voeg producten toe en kan ze afvinken tijdens het boodschappen doen. Simpel, maar verrassend handig op de telefoon.
+
+7. Weekmenu planner
+Ik plan voor elke dag een maaltijd en de tool maakt automatisch een boodschappenlijst. Dat scheelt elke dag nadenken over eten.
+
+8. Habit tracker
+Ik houd gewoontes bij zoals wandelen, lezen of sporten. Elke dag kan ik aanvinken wat ik gedaan heb en zie ik mijn voortgang.
+
+9. Cadeau-idee generator
+Ik vul een paar kenmerken in, zoals hobby of leeftijd, en de tool geeft willekeurige cadeau-ideeën. Handig als je even geen inspiratie hebt.
+
+10. Inspiratie- of quote generator
+Met   n klik verschijnt een inspirerende quote of gedachte. Leuk als opener van een les of gewoon voor jezelf.
+
+11. Reisbudget calculator
+Ik vul kosten in zoals hotel, eten en vervoer en de tool telt alles op. Zo zie ik snel wat een weekendje weg ongeveer kost.
+
+12. Cadeau-idee generator
+Ik vul een paar kenmerken in, zoals hobby of leeftijd, en de tool geeft willekeurige cadeau-idee n. Handig als je even geen inspiratie hebt.
+
+13. Beslis-hulp
+Ik vul twee of drie opties in en laat de tool random kiezen. Soms is dat precies het zetje dat je nodig hebt om een beslissing te nemen.
+
+14. Inspiratie- of quote generator
+Met één klik verschijnt een inspirerende quote of gedachte. Leuk als opener van een les of gewoon voor jezelf.
+
